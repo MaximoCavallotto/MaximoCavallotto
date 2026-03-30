@@ -1,6 +1,13 @@
 # 💫 About Me:
 Hola, soy Máximo 👋<br><br>Desarrollador Backend .NET | C# | SQL Server<br><br>Tras 15 años como músico profesional, transicioné a la tecnología aplicando la misma disciplina, rigor y metodología de estudio. En mi formación priorizo la calidad de código sobre la velocidad: diseño en capas, seguridad (Identity) y SQL optimizado. Busco aportar soluciones mantenibles y escalables desde el primer día.
 
+---
+
+### 🚀 Proyecto Destacado: Expedita
+Acá te presento mi mejor proyecto, un gestor inter-áreas desarrollado con .NET y React:
+
+[![Demo Expedita](https://img.youtube.com/vi/kWybaBKLf84/0.jpg)](https://youtu.be/kWybaBKLf84)
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/maximo-cavallotto) 
